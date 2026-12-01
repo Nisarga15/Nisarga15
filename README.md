@@ -45,7 +45,7 @@ I specialize in:
 <!-- ===================== STATUS ===================== -->
 ## 🧠 Current Role
 
-**Data Analyst Intern (Systems & Backend Engineering Focus)**  
+**Software Engineer**  
 **Metropolitan Transportation Authority (MTA), New York**
 
 I work close to production systems where data, backend services, and operations meet.
